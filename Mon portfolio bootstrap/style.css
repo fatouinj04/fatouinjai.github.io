@@ -1,0 +1,208 @@
+/* Importation de polices de caractères */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+/* Styles de base pour le corps de la page */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #070707;
+    background-color: #f8f9fa;
+}
+/* Styles pour les titres */
+h1, h2, h3, h4, h5 {
+    font-weight: 700;
+    color: #089c1b;
+}
+.navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(7, 7, 7, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #080808 !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #555 !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #046b2b !important;
+}
+
+.nav-link.active {
+    color: #048a0b !important;
+    border-bottom: 2px solid #0a7c0a;
+}
+Style des Sections
+/* Styles pour la section "À propos" */
+#a-propos {
+    background-color: #939993; /* Correspond au fond de la page d'accueil */
+}
+
+/* Styles pour les titres des blocs (Parcours, Valeurs, Mission) */
+.card-title.text-success {
+    color: #e0e6e2 !important; /* Une couleur qui rappelle la nature/l'agriculture */
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Styles pour la liste dans les cartes */
+.card ul {
+    list-style: none; /* Supprime les puces par défaut */
+    padding-left: 0;
+}
+
+.card ul li {
+    padding: 5px 0;
+}
+
+/* Styles pour les icônes Font Awesome */
+.card i {
+    color: #657569; /* Couleur d'accent pour les icônes */
+}
+
+/* Styles pour l'image de profil */
+#a-propos .rounded-circle {
+    max-width: 100%;
+    height: auto;
+    border: 5px solid #fff;
+}
+/* Section d'accueil (Héro) */
+#accueil {
+    padding-top: 150px;
+    padding-bottom: 150px;
+    text-align: center;
+    background-color: #9da5a0;
+}
+
+#accueil h1 {
+    font-size: 3rem;
+    font-weight: 900;
+}
+
+#accueil .lead {
+    font-size: 1.25rem;
+    color: #616462;
+}
+
+/* Sections des projets, compétences et services */
+#projets, #competences, #services {
+    padding: 80px 0;
+}
+/* Section de la page Projets */
+#projets {
+  background-color: #ffffff;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+#projets h2 {
+  color: #013b10; /* Assurez-vous d'utiliser la couleur de votre palette */
+  font-weight: 700;
+}
+
+#projets h3 {
+  font-weight: 600;
+}
+
+/* Style des images des projets */
+#projets img {
+  border: 1px solid #ddd;
+  padding: 5px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#projets img:hover {
+  transform: scale(1.02); /* Effet de zoom au survol */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#services-competences {
+    background-color: #f8f9fa;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#services-competences h2 {
+    color: #013b10;
+}
+
+.card-title {
+    font-weight: 700;
+    color: #055e2d;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card ul {
+    padding-left: 0;
+}
+
+.card ul li {
+    padding: 5px 0;
+}
+
+.card i {
+    color: #086117;
+}
+#contact {
+    background-color: #ffffff;
+    padding: 80px 0;
+}
+
+#contact h2 {
+    color: #212529;
+}
+
+#contact h3 {
+    color: #025f02;
+}
+
+/* Styles pour les icônes de contact */
+#contact .list-unstyled i {
+    color: #055e11;
+}
+
+/* Styles pour les icônes de réseaux sociaux */
+.social-icons a {
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #013b10;
+}
+
+/* Styles pour les champs de formulaire */
+.form-control {
+    border-radius: 8px;
+    border-color: #ddd;
+}
+footer {
+    background-color: #5c5e5f;
+    color: #ffffff;
+    padding: 40px 0;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #1b3b5e;
+}
